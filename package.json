@@ -1,0 +1,1 @@
+{"name":"performance-portal","version":"2.1.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","check":"node --check site/assets/app.js && node --check site/assets/model.js && npm test"},"engines":{"node":">=22"}}
